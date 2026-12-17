@@ -17,7 +17,7 @@ video wishes and a finale where a new core memory forms, which she can fill with
    wish) appears. Broken vases stay open, glowing, and can be opened again with one tap.
 4. **Page 3: Finale**. Sparks of every colour stream together into a new golden memory sphere. It beats
    like a heart and bursts into "Happy Birthday, Altik". Then she can **upload her photos or videos from
-   the day**. They fill the sphere and also appear on the memory wall as gold spheres.
+   the day**. They fill the sphere and also appear on the memory wall as gold spheres (saved in her browser).
 
 Each page has a "Next" button at the bottom, the top bar switches between Memories and Wishes, and the
 phone's back button works. The counter shows how many memories she has opened.
@@ -48,35 +48,48 @@ content/
   extension.
 - **Signature**: set `"from": "Your name"` in `config.json` to sign the letter.
 
-### Optimize before deploying (important)
+### After adding or changing files (important)
 
-Phone photos are 3–8 MB each and iPhone videos are HEVC `.mov`, which Chrome on Android can't play. Run:
+GitHub Pages only serves files, so the page reads its list of photos, videos, wishes and songs from
+`manifest.json`. Rebuild it whenever you add, remove or rename something in `content/`:
+
+```bash
+python3 tools/build_manifest.py    # plain Python 3, nothing to install
+```
+
+New phone photos and videos should be optimized first (this also rebuilds the manifest):
 
 ```bash
 pip install pillow pillow-heif     # pillow-heif only needed for iPhone .heic photos
-python tools/optimize.py           # needs ffmpeg installed
+python3 tools/optimize.py          # needs ffmpeg installed
 ```
 
-It rotates and resizes photos, converts videos to `.mp4` that plays on any phone, and creates the small
-thumbnails that glow inside the spheres. Originals are copied to `originals_backup/` first.
+It rotates and resizes photos, converts videos to `.mp4` that plays on any phone (also bringing each file
+under GitHub's 100 MB limit), and creates the small thumbnails that glow inside the spheres. Originals are
+copied to `originals_backup/` first, which is not uploaded to GitHub.
 
 ## Run locally
 
 ```bash
-node server.js          # Node 18+, no npm install needed
-# open http://localhost:3000   (add ?reset to clear your own "seen" progress while testing)
+python3 -m http.server 8000
+# open http://localhost:8000   (add ?reset to clear your own "seen" progress while testing)
 ```
 
-## Deploy on Render
+## Deploy on GitHub Pages
 
-1. Push this folder to a GitHub repo. Keep each file under 100 MB; the optimizer takes care of that.
-2. On Render choose **New → Blueprint** and pick the repo. `render.yaml` sets up everything.
-3. Send her the `https://….onrender.com` link.
+1. Push this folder to the GitHub repo (`main` branch).
+2. On GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`,
+   folder `/ (root)` → Save**.
+3. About a minute later the site is at `https://saltanatz.github.io/altik-birthday/`. Every push updates it.
 
-**About her uploads:** they are saved on a persistent disk (`/var/data`). Render only provides disks on paid
-instances (Starter, about $7 a month), which is what `render.yaml` uses. On the **free** plan everything
-else works, but her uploads are **deleted every time the service restarts or sleeps**. Free services also take
-about 30–50 seconds to wake up the first time she opens the link. If you use Free anyway, open the link
-yourself a minute before sending it.
+`.nojekyll` must stay in the root: without it GitHub hides `content/.thumbs`, the sphere previews.
 
-Note: anyone who has the link can see the site and upload to it, so share it only with her.
+If the repo or account name changes, update the two `saltanatz.github.io/altik-birthday` links in
+`index.html` (`og:image`, `og:url`) so the link preview image still shows in messengers.
+
+**About her uploads:** GitHub Pages has no server, so the photos she adds in the finale are saved **in her
+browser on that device**. They stay after reloads and show up on the wall, but they aren't sent anywhere and
+won't appear on other devices.
+
+**Privacy:** the site is public to anyone with the link (and, on a free account, the repo must be public
+for Pages to work, so the photos can be seen on GitHub too).

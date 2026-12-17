@@ -1,0 +1,579 @@
+{
+ "name": "Altik",
+ "age": 23,
+ "birthday": "2026-12-18",
+ "from": "",
+ "dedication": "To every memory you've made so far, and to all the beautiful ones still waiting for you.",
+ "vault": {
+  "title": "From your people",
+  "subtitle": "Every vase holds a wish. Tap one a few times to break it open."
+ },
+ "shelves": [
+  {
+   "id": "friends",
+   "title": "",
+   "items": [
+    {
+     "type": "video",
+     "src": "content/memories/friends/-5708852437565046142.mp4",
+     "thumb": "content/.thumbs/memories/friends/-5708852437565046142.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/cpm35%202023-04-13%20202915.965.jpg",
+     "thumb": "content/.thumbs/memories/friends/cpm35%202023-04-13%20202915.965.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/IMG_0048.jpg",
+     "thumb": "content/.thumbs/memories/friends/IMG_0048.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/IMG_0602.jpg",
+     "thumb": "content/.thumbs/memories/friends/IMG_0602.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/IMG_1060.jpg",
+     "thumb": "content/.thumbs/memories/friends/IMG_1060.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/IMG_1143.jpg",
+     "thumb": "content/.thumbs/memories/friends/IMG_1143.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/IMG_1315.jpg",
+     "thumb": "content/.thumbs/memories/friends/IMG_1315.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/IMG_6787%203.jpg",
+     "thumb": "content/.thumbs/memories/friends/IMG_6787%203.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/IMG_6788.jpg",
+     "thumb": "content/.thumbs/memories/friends/IMG_6788.jpg",
+     "caption": ""
+    },
+    {
+     "type": "video",
+     "src": "content/memories/friends/IMG_7222.mp4",
+     "thumb": "content/.thumbs/memories/friends/IMG_7222.jpg",
+     "caption": ""
+    },
+    {
+     "type": "video",
+     "src": "content/memories/friends/Movie%20on%2005.04.2026%20at%2017.56.mp4",
+     "thumb": "content/.thumbs/memories/friends/Movie%20on%2005.04.2026%20at%2017.56.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.41.15.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.41.15.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.41.27.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.41.27.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.41.39.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.41.39.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.41.56.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.41.56.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.42.51.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.42.51.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.42.59.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.42.59.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.43.08.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.43.08.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.43.19.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.43.19.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.43.25.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.43.25.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.44.02.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.44.02.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.44.30.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.44.30.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.44.57.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.44.57.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.45.01.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.45.01.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.45.40.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.45.40.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.45.44.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.45.44.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.45.53.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.45.53.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.46.17.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.46.17.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.46.23.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.46.23.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.46.27.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.46.27.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.46.37.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.46.37.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.49.37.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.49.37.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.49.51.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.49.51.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.49.54.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.49.54.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.49.58.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.49.58.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.50.17.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.50.17.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.50.19.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.50.19.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.50.58.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.50.58.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-16%2023.51.05.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-16%2023.51.05.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.02.53.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.02.53.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.02.55.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.02.55.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.02.56.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.02.56.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.02.57.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.02.57.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.02.58.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.02.58.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.02.59.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.02.59.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.03.00.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.03.00.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.03.01.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.03.01.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.03.02.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.03.02.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.03.03.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.03.03.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.03.04.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.03.04.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.03.21.jpeg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.03.21.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.04.41.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.04.41.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.04.43.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.04.43.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.04.44.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.04.44.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/friends/photo_2026-12-17%2000.04.46.jpg",
+     "thumb": "content/.thumbs/memories/friends/photo_2026-12-17%2000.04.46.jpg",
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": "little-altik",
+   "title": "",
+   "items": [
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-16%2023.41.02.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-16%2023.41.02.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-16%2023.41.04.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-16%2023.41.04.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.50.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.50.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.51.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.51.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.52.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.52.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.53.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.53.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.54.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.54.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.55.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.55.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.56.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.56.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.57%20%281%29.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.57%20%281%29.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.57.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.57.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.58.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.58.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.57.59.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.57.59.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.00.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.00.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.01.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.01.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.02.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.02.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.03.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.03.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.05.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.05.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.06.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.06.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.07.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.07.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.08.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.08.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.10.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.10.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.11.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.11.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.12.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.12.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.13.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.13.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.14.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.14.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.15.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.15.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.16.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.16.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.17.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.17.jpg",
+     "caption": ""
+    },
+    {
+     "type": "image",
+     "src": "content/memories/little-altik/photo_2026-12-17%2019.58.24.jpeg",
+     "thumb": "content/.thumbs/memories/little-altik/photo_2026-12-17%2019.58.24.jpg",
+     "caption": ""
+    }
+   ]
+  }
+ ],
+ "wishes": [
+  {
+   "from": "Aruzhan",
+   "text": "алтик, с днем рождения бауырымм!! желаю тебе всего самого наилучшего, духовного благополучия и удачи во всех твоих делах🙏🏻🙏🏻 я очень рада, что познакомилась с тобой в этом семестре, и я помню даже в первый же день знакомства завайбились💪🏻 im impressed of how dedicated u are to ur studies and swimming, also a biology major. ALSOO u know dada about cola zero so i already cherish u. i hope you know that u are so loved and appreciated by so many people bc u are like the sunshine in their life. can i mention about how i absolutely love the say u story tell bc u make it so interesting. i hope that we will tusa more and more bc to have friends like u around is such a gift and i want u to remember this all the time. ILY girly happy birthday🤍🤍🤍💋💋💋\nот руш"
+  },
+  {
+   "from": "Merey",
+   "text": "Алтик, с днём рождения! 🤍\nТы меня рили восхищаешь учёбой, вице-президентством в плавании, теннис-пенис, и ты вкладываешься во все это с душой. Желаю тебе добиться всех академических целей и спортивных вершин. Пусть все твои идеи воплощаются, а твои старания замечаются и ценятся. И не забывай отдыхать. Ты классная не только из-за достижений, а сама по себе."
+  }
+ ],
+ "videos": [
+  {
+   "name": "Adiya",
+   "src": "content/videos/Adiya.mp4",
+   "thumb": "content/.thumbs/videos/Adiya.jpg"
+  },
+  {
+   "name": "Kamila",
+   "src": "content/videos/Kamila.mp4",
+   "thumb": "content/.thumbs/videos/Kamila.jpg"
+  },
+  {
+   "name": "Salta",
+   "src": "content/videos/Salta.mp4",
+   "thumb": "content/.thumbs/videos/Salta.jpg"
+  },
+  {
+   "name": "нази <:3",
+   "src": "content/videos/%D0%BD%D0%B0%D0%B7%D0%B8%20%3C%3A3.mp4",
+   "thumb": "content/.thumbs/videos/%D0%BD%D0%B0%D0%B7%D0%B8%20%3C%3A3.jpg"
+  }
+ ],
+ "music": [
+  {
+   "src": "content/music/1-song.m4a",
+   "finale": false
+  },
+  {
+   "src": "content/music/finale.m4a",
+   "finale": true
+  }
+ ],
+ "letter": null,
+ "uploads": []
+}

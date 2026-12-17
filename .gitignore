@@ -1,5 +1,3 @@
-node_modules/
 originals_backup/
-content/uploads/*
-!content/uploads/.gitkeep
+node_modules/
 .DS_Store

@@ -57,10 +57,33 @@
 
   /* ---------------- data ---------------- */
   async function loadManifest() {
-    const r = await fetch('/api/manifest', { cache: 'no-store' });
+    const r = await fetch('manifest.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error('manifest ' + r.status);
     state.m = await r.json();
+    try { state.m.uploads = await Today.list(); } catch (e) { console.warn('saved uploads unavailable', e); state.m.uploads = []; }
   }
+
+  /* Altik's "memory of today" uploads. GitHub Pages has no server, so they live in this browser (IndexedDB). */
+  const Today = (() => {
+    let dbp = null, urls = [];
+    const db = () => dbp || (dbp = new Promise((res, rej) => {
+      const q = indexedDB.open('altik-today', 1);
+      q.onupgradeneeded = () => q.result.createObjectStore('m', { keyPath: 'id' });
+      q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error);
+    }));
+    const tx = async (mode, fn) => { const d = await db(); return new Promise((res, rej) => { const t = d.transaction('m', mode); const r = fn(t.objectStore('m')); t.oncomplete = () => res(r && r.result); t.onerror = () => rej(t.error); }); };
+    return {
+      async list() {
+        const rows = (await tx('readonly', (s) => s.getAll())) || [];
+        urls.forEach((u) => URL.revokeObjectURL(u)); urls = [];
+        return rows.sort((a, b) => a.time - b.time).map((m) => { const u = URL.createObjectURL(m.blob); urls.push(u); return { type: m.type, src: u, caption: m.caption || '', time: m.time }; });
+      },
+      add(file, caption) {
+        const type = (file.type || '').startsWith('video') || /\.(mp4|mov|m4v|webm)$/i.test(file.name || '') ? 'video' : 'image';
+        return tx('readwrite', (s) => s.put({ id: Date.now() + '-' + Math.random().toString(36).slice(2, 8), type, caption, time: Date.now(), blob: file }));
+      },
+    };
+  })();
   function addGroup(g) { state.groups[g.id] = { ...g, ids: [] }; return state.groups[g.id]; }
   function addItem(g, it) {
     it.id = `${g.id}:${g.ids.length}`;
@@ -1107,17 +1130,10 @@
   });
 
   /* ---------------- uploads (Altik's memories of today) ---------------- */
-  function uploadOne(file, caption, onProgress) {
-    return new Promise((resolve, reject) => {
-      const xhr = new XMLHttpRequest();
-      xhr.open('POST', '/api/upload?name=' + encodeURIComponent(file.name || 'memory'));
-      xhr.setRequestHeader('Content-Type', file.type || 'application/octet-stream');
-      if (caption) xhr.setRequestHeader('X-Caption', encodeURIComponent(caption));
-      xhr.upload.onprogress = (e) => { if (e.lengthComputable) onProgress(e.loaded / e.total); };
-      xhr.onload = () => (xhr.status === 200 ? resolve(JSON.parse(xhr.responseText)) : reject(new Error(xhr.responseText || 'Upload failed')));
-      xhr.onerror = () => reject(new Error('Network problem, please try again'));
-      xhr.send(file);
-    });
+  async function uploadOne(file, caption, onProgress) {
+    onProgress(0.3);
+    await Today.add(file, caption);
+    onProgress(1);
   }
   function setRing(p) { $('#coreRing').style.strokeDashoffset = String(1 - p); }
   $('#fileInput').addEventListener('change', async (e) => {
@@ -1135,7 +1151,7 @@
         });
         okCount++;
       } catch (err) {
-        st.classList.add('err'); st.textContent = `Couldn't save "${files[i].name}": ${err.message}`;
+        st.classList.add('err'); st.textContent = `Couldn't save "${files[i].name}": ${(err && err.message) || 'not enough space on this device'}`;
       }
     }
     setRing(0); btn.classList.remove('busy');
@@ -1148,7 +1164,7 @@
     FX.ring(r.left + r.width / 2, r.top + r.height / 2, ['#ffc93c', '#fff'], 40, 7);
     SFX.success(); SFX.sparkle(8);
     $('#coreOrb').classList.add('settle'); setTimeout(() => $('#coreOrb') && $('#coreOrb').classList.remove('settle'), 950);
-    if (!st.classList.contains('err')) st.textContent = okCount > 1 ? `✨ ${okCount} moments are now part of your core memory, and on the memory wall.` : '✨ Saved forever in your core memory, and on the memory wall.';
+    if (!st.classList.contains('err')) st.textContent = okCount > 1 ? `✨ ${okCount} moments are now part of your core memory, and on the memory wall.` : '✨ Saved in your core memory, and on the memory wall.';
   });
 
   /* ==========================================================================

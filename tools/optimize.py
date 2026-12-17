@@ -10,6 +10,7 @@ What it does
   * videos  -> H.264/AAC .mp4 (plays on every phone), shorter side <= 720px, fast-start;
                only re-encoded if needed (not H.264, not .mp4, or bigger than 40 MB)
   * thumbs  -> small JPEGs in content/.thumbs/ that glow inside the spheres
+  * then rebuilds manifest.json (tools/build_manifest.py)
 
 Needs: Pillow (pip install pillow), ffmpeg on PATH. Optional: pillow-heif for iPhone .heic photos.
 Originals are copied to ./originals_backup/ before anything is replaced.
@@ -132,6 +133,8 @@ def main():
             except Exception as e:  # noqa: BLE001
                 print(f"  !! could not process {p.relative_to(CONTENT)}: {e}")
     print("Done ✨")
+    import runpy  # refresh manifest.json so the page knows about the new files
+    runpy.run_path(str(Path(__file__).with_name("build_manifest.py")), run_name="__main__")
 
 
 if __name__ == "__main__":
