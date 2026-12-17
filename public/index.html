@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy Birthday, Altik ✨</title>
+  <meta name="description" content="Twenty-three years of glowing memories — happy birthday, Altik!">
+  <meta property="og:title" content="A Memory Hall for Altik ✨">
+  <meta property="og:description" content="Twenty-three years of glowing memories are waiting for you. Happy birthday!">
+  <meta property="og:image" content="/og.jpg">
+  <meta name="theme-color" content="#1c0b40">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.45' cy='.4'%3E%3Cstop offset='0' stop-color='%23fff6c8'/%3E%3Cstop offset='.5' stop-color='%23ffc93c'/%3E%3Cstop offset='1' stop-color='%23b7700a'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='28' fill='url(%23g)'/%3E%3Cellipse cx='23' cy='20' rx='8' ry='5' fill='%23fff' opacity='.8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <!-- ============ INTRO ============ -->
+  <section id="intro" class="intro">
+    <canvas id="helix" aria-hidden="true"></canvas>
+    <div class="intro-copy">
+      <p class="eyebrow">December 18</p>
+      <h1 class="title"><span class="shimmer">Happy Birthday,</span><span class="shimmer name">Altik</span></h1>
+      <p class="lead">Twenty-three years of memories, kept in glass and light.<br>They've been waiting for you.</p>
+      <button id="enterBtn" class="btn-magic" type="button">
+        <span class="btn-orb-dot"></span>
+        <span>Open the memory hall</span>
+      </button>
+      <p class="hint"><svg class="i"><use href="#i-sound"/></svg> sound on for the full magic</p>
+    </div>
+  </section>
+
+  <!-- ============ TOP BAR ============ -->
+  <header id="topbar" class="topbar">
+    <span class="brand"><span class="brand-orb"></span><span>Altik</span></span>
+    <nav>
+      <button type="button" data-go="hall" class="tab">Memories</button>
+      <button type="button" data-go="friends" class="tab" id="tabFriends">Wishes</button>
+    </nav>
+    <span class="progress" id="progress" title="Memories opened"><span class="progress-orb"></span><b id="progressNum">0</b><span class="progress-slash">/</span><span id="progressTotal">0</span></span>
+    <button id="soundBtn" class="icon-btn" type="button" aria-label="Toggle sound"><svg class="i"><use href="#i-sound"/></svg></button>
+  </header>
+
+  <!-- ============ PAGE 1: MEMORY HALL ============ -->
+  <main id="hall" class="view" hidden>
+    <header class="view-head">
+      <h2 class="script-title"><span class="shimmer">Altik's Memory Hall</span></h2>
+      <p class="view-lead">Turn the shelves left and right · tap a sphere to open it</p>
+    </header>
+    <div class="wall-wrap">
+      <div id="wall" class="wall" aria-label="Memory shelves">
+        <svg class="wall-ledges" id="wallLedges" aria-hidden="true"></svg>
+        <div class="wall-orbs" id="wallOrbs"></div>
+      </div>
+      <button class="wall-arrow left" id="wallLeft" type="button" aria-label="Turn left"><svg class="i"><use href="#i-left"/></svg></button>
+      <button class="wall-arrow right" id="wallRight" type="button" aria-label="Turn right"><svg class="i"><use href="#i-right"/></svg></button>
+    </div>
+    <div class="next-cta">
+      <button type="button" class="btn-magic" id="hallNext"><span class="btn-orb-dot"></span><span id="hallNextLabel">Next: wishes from your people</span></button>
+    </div>
+  </main>
+
+  <!-- ============ PAGE 2: FRIENDS' WISHES ============ -->
+  <main id="friends" class="view" hidden>
+    <header class="view-head">
+      <p class="eyebrow">Sealed with love</p>
+      <h2 class="script-title"><span class="shimmer gold" id="vaultTitle">From your people</span></h2>
+      <p class="view-lead" id="vaultLead">Every vase holds a wish. Tap one a few times to break it open.</p>
+    </header>
+    <div id="vases" class="vases"></div>
+    <div class="next-cta">
+      <p class="cta-note">One more memory is waiting.<br>It isn't on any shelf yet, because it's being made today.</p>
+      <button type="button" class="btn-magic" data-finale><span class="btn-orb-dot"></span><span>Go to the finale</span></button>
+    </div>
+  </main>
+
+  <!-- ============ STAGE (orb opening + viewer) ============ -->
+  <div id="stage" class="stage" hidden>
+    <div class="stage-backdrop" id="stageBackdrop"></div>
+    <div id="viewer" class="viewer" hidden role="dialog" aria-modal="true" aria-label="Memory">
+      <div class="viewer-card" id="viewerCard">
+        <div class="viewer-head" id="viewerHead"></div>
+        <div class="viewer-media" id="viewerMedia"></div>
+        <div class="viewer-caption" id="viewerCaption"></div>
+        <div class="viewer-meta" id="viewerMeta"></div>
+      </div>
+      <button class="v-btn v-close" id="vClose" type="button" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button>
+      <button class="v-btn v-prev" id="vPrev" type="button" aria-label="Previous memory"><svg class="i"><use href="#i-left"/></svg></button>
+      <button class="v-btn v-next" id="vNext" type="button" aria-label="Next memory"><svg class="i"><use href="#i-right"/></svg></button>
+    </div>
+  </div>
+
+  <!-- ============ PAGE 3: FINALE ============ -->
+  <section id="finale" class="finale" hidden>
+    <div class="finale-rays" aria-hidden="true"></div>
+    <div class="finale-inner">
+      <p class="whisper" id="whisper"></p>
+      <div class="core-wrap" id="coreWrap">
+        <div class="core-glow" aria-hidden="true"></div>
+        <div class="core-swirl" aria-hidden="true"></div>
+        <svg class="core-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" pathLength="1" id="coreRing"/></svg>
+        <div class="core-slot" id="coreSlot"></div>
+      </div>
+      <div class="finale-copy" id="finaleCopy">
+        <h2 class="finale-title" id="finaleTitle"></h2>
+        <p class="finale-sub" id="finaleSub"></p>
+        <p class="dedication" id="dedication"></p>
+        <div class="upload-card">
+          <p class="core-note" id="coreNote"></p>
+          <input type="text" id="capInput" class="cap-input" maxlength="300" placeholder="A few words about this moment (optional)">
+          <label class="btn-magic gold upload-btn">
+            <input type="file" id="fileInput" accept="image/*,video/*" multiple hidden>
+            <span class="btn-orb-dot"></span><span>Upload your photo from today</span>
+          </label>
+          <p class="upload-status" id="uploadStatus" aria-live="polite"></p>
+          <div class="today-orbs" id="todayOrbs"></div>
+        </div>
+        <div class="finale-actions">
+          <button type="button" class="btn-ghost" id="letterBtn" hidden>💌 Read the letter</button>
+          <button type="button" class="btn-ghost" id="replayBtn">↻ Replay</button>
+          <button type="button" class="btn-ghost" id="backBtn">← Back to the memories</button>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="skip" id="skipBtn">Skip ›</button>
+  </section>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="toast" id="toast" role="status"></div>
+
+  <!-- shared SVG defs: icons, crack blur, golden vase -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="crackBlur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.1"/></filter>
+      <filter id="vaseCrackBlur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+      <linearGradient id="vaseGold" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0" stop-color="#6b3e02"/><stop offset=".16" stop-color="#b8780f"/><stop offset=".33" stop-color="#ffe9a3"/>
+        <stop offset=".42" stop-color="#ffd25a"/><stop offset=".68" stop-color="#d8981f"/><stop offset=".9" stop-color="#8a5506"/><stop offset="1" stop-color="#5a3301"/>
+      </linearGradient>
+      <radialGradient id="vaseShade" cx=".5" cy=".55" r=".6">
+        <stop offset=".55" stop-color="#3a1d00" stop-opacity="0"/><stop offset="1" stop-color="#3a1d00" stop-opacity=".55"/>
+      </radialGradient>
+      <radialGradient id="vaseLight" cx=".5" cy=".55" r=".55">
+        <stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#fff3b8"/><stop offset="1" stop-color="#ffc94a" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="vaseRimIn" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2b1500"/><stop offset="1" stop-color="#7a4a06"/></linearGradient>
+      <clipPath id="vaseClip" clipPathUnits="userSpaceOnUse"><path d="M36 7 Q50 4 64 7 L63.5 13 Q58 15 58.5 22 Q59 31 72 40 Q90 54 86 84 Q82 108 63 118 Q58.5 122 60.5 128 L67 133 Q50 139 33 133 L39.5 128 Q41.5 122 37 118 Q18 108 14 84 Q10 54 28 40 Q41 31 41.5 22 Q42 15 36.5 13 Z"/></clipPath>
+      <clipPath id="vaseBroken" clipPathUnits="userSpaceOnUse"><polygon points="0,140 0,76 9,72 17,80 25,70 33,77 41,66 49,75 57,64 64,74 72,68 80,79 89,71 100,77 100,140"/></clipPath>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></symbol>
+      <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9.5l5 5M21 9.5l-5 5"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></symbol>
+    </defs>
+  </svg>
+
+  <script src="/js/sfx.js"></script>
+  <script src="/js/fx.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
